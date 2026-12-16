@@ -1,0 +1,13 @@
+{
+  "name": "SUNPRO FLEX 勤怠管理システム",
+  "short_name": "SUNPRO FLEX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf8ff",
+  "theme_color": "#087fc4",
+  "icons": [
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
